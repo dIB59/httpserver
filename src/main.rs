@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hello, world!");
+    println!("I hope I get the job!");
 }
